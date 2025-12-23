@@ -152,7 +152,7 @@ nav{
 }
 .add-post-bar button:active{
     transform: scale(1.07);
-    background: hsl(0, 100%, 79%)
+    background: hsl(0, 100%, 79%);
 }
 
 .add-post {
