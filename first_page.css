@@ -1,0 +1,74 @@
+body{
+    background-color: aquamarine;
+}
+#nav{
+    background-color: rgb(255, 0, 0);
+    font-size: 30px;
+    color: white;
+    padding: 5px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+#userCount{
+    font-size: 2em;
+    font-weight: bold;
+}
+#container1{
+    margin-top: 80px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+}
+#container2{
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+}
+#container3{
+    display: grid;
+    place-items: center;
+    margin-top: 40px;
+}
+h2{
+    font-size: 3em;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+button{
+    font-size: 0.7em;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    padding: 5px 10px;
+    box-shadow: 8px 5px 5px rgb(71, 28, 28);
+    cursor: pointer;
+}
+#signin{
+    background-color: rgb(255, 0, 85);
+}
+#signup{
+    background-color: blue;
+}
+button:hover{
+    transform: scale(1.05);
+}
+button:active{
+    background-color: chartreuse;
+    transform: scale(1.07);
+}
+#label1{
+    font-weight: bold;
+    color: rgb(5, 98, 0);
+}
+#label2{
+    font-weight: bold;
+    color: rgb(5, 98, 0);
+}
+
+

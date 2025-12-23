@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit | Feed</title>
+    <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+
+    <nav>
+        <span id="menu">&#9776;</span>
+        <div class="dropdown1">
+            <ul>
+                <li>profile</li>
+                <li>your posts</li>
+                <li>followers</li>
+                <li>followings</li>
+                <li>logout</li>
+                <li>delete account</li>
+            </ul>
+        </div>
+        <span class="logo">orbit.com</span>
+        <span id="search">&#128269;</span>
+        <div class="dropdown2">
+            <ul>
+                <li>search peoples</li>
+                <li>search posts</li>
+            </ul>
+        </div>
+        <span id="profilepic">
+            <img src="profilePic.png" alt="">
+        </span>
+        <span id="region">
+            <img src="region.png" alt="Region: India">
+        </span>
+    </nav>
+
+
+
+<div id="feed-wrapper">
+
+    <!-- ADD POST BUTTON -->
+    <div class="add-post-bar">
+        <button id="showPostBox">Add Post</button>
+    </div>
+
+    <!-- ADD POST BOX (HIDDEN INITIALLY) -->
+    <div class="add-post hidden" id="postBox">
+        <textarea placeholder="What's on your mind?" rows="3"></textarea>
+        <button>Post</button>
+    </div>
+
+    <!-- FEED (SCROLLABLE) -->
+    <div id="feed">
+
+        <!-- POST -->
+        <div class="post">
+            <p class="post-user">@sanjeet</p>
+            <p class="post-text">Hello world! This is my first post.</p>
+
+            <div class="post-actions">
+                <button>Like</button>
+                <span>3 likes</span>
+
+                <button class="toggle-comments">Comments</button>
+                <span>4 comments</span>
+            </div>
+
+            <!-- COMMENTS -->
+            <div class="comments">
+                <!-- visible comments (max 2) -->
+                <p><b>@aman:</b> Nice 🔥</p>
+                <p><b>@rahul:</b> Clean UI</p>
+
+                <!-- hidden comments -->
+                <div class="more-comments hidden">
+                    <p><b>@rohit:</b> Looks great</p>
+                    <p><b>@neha:</b> Keep going</p>
+                </div>
+
+                <!-- ADD COMMENT -->
+                <div class="add-comment">
+                    <input type="text" placeholder="Write a comment...">
+                    <button>Add Comment</button>
+                </div>
+            </div>
+
+        </div>
+        
+        <!-- ANOTHER POST -->
+        
+
+        </div>
+
+    </div>
+</div>
+
+    <script src="feed.js"></script>
+</body>
+</html>

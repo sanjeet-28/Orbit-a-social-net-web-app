@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>orbit</title>
+    <link rel="stylesheet" href="first_page.css">
+</head>
+<body>
+    <nav id="nav">orbit.com</nav>
+    
+    <div id="container3">
+        <h2 id="welcome">Welcome to Orbit</h2>
+        <p id="p">A social media web application</p>
+        
+        <p id="userCount"></p>
+    </div>
+
+    <div id="container1">
+        <label for="signin" id="label1">already a user: </label>
+        <a href="signin_page.html">
+            <button id="signin">sign in</button>
+        </a>
+    </div>
+
+    <div id="container2">
+        <label for="signup" id="label2">new user: </label>
+        <a href="signup_page.html">
+            <button id="signup">sign up</button>
+        </a>
+    </div>
+
+    <script>
+        const users = JSON.parse(localStorage.getItem("users")) || {};
+        const count = Object.keys(users).length;
+
+        document.getElementById("userCount").innerText =
+            `Registered users: ${count}`;
+    </script>
+
+
+</body>
+</html>

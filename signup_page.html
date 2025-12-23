@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <link rel="stylesheet" href="signup_page.css">
+</head>
+<body>
+    <nav id="nav">orbit.com</nav>
+
+    <div class="already">
+        <span id="olduser">already a user: </span>
+        <a href="signin_page.html">
+            <button id="signin">sign in</button>
+        </a>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <span id="username">username: </span>
+            <input type="text" id="input1">
+        </div>
+        <div class="row">
+            <span id="password">password: </span>
+            <input type="password" id="input2">
+        </div>
+        <div class="row">
+            <span id="confirmpassword"> confirm password: </span>
+            <input type="password" id="input3">
+        </div>
+    </div>
+
+    <div class="btn">
+        <button id="signup" onclick="signUp()">sign up</button>
+    </div>
+
+    <p id="error"></p>
+
+    <script src="auth.js"></script>
+
+</body>
+</html>
