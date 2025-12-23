@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(255, 115, 248);
+}
+#nav{
+    background-color: rgb(255, 0, 0);
+    font-size: 30px;
+    color: white;
+    padding: 5px;
+}
+#container1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 2vw;
+}
+img{
+    width: 19vw;
+    height: 19vw;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+img:hover{
+    transform: scale(1.2);
+}
+#name{
+    font-size: 2.5em;
+    font-weight: bold;
+}
+#container2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 30px;
+    flex-direction: column;
+    font-size: 3rem;
+    font-style: italic;
+}
+.counts{
+    font-style: normal;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    display: inline-block;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+.counts:hover{
+    transform: scale(1.5);
+}
+#followerscount{
+    color: blue;
+}
+#followingcount{
+    color: rgb(255, 0, 0);
+}
+#postscount{
+    color: rgb(255, 225, 0);
+}
