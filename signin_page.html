@@ -1,39 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sign in</title>
-    <link rel="stylesheet" href="signin_page.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit | Sign In</title>
+  <link rel="stylesheet" href="signin_page.css" />
 </head>
 <body>
-    <nav id="nav">orbit.com</nav>
+  <nav id="nav">
+    <span id="brand">orbit.com</span>
+    <a id="topBtn" href="signup_page.html">New user: Sign Up</a>
+  </nav>
 
-    <div class="new">
-        <span id="newuser">new user: </span>
-        <a href="signup_page.html">
-            <button id="signup">sign up</button>
-        </a>
+  <div id="container">
+    <h2 id="title">Sign In</h2>
+    <p id="subtitle">Welcome back 👋</p>
+
+    <div class="card">
+      <label class="label" for="input1">Username</label>
+      <input id="input1" type="text" placeholder="Enter username" autocomplete="username" />
+
+      <label class="label" for="input2">Password</label>
+      <input id="input2" type="password" placeholder="Enter password" autocomplete="current-password" />
+
+      <button id="btn" onclick="signIn()">Sign In</button>
+
+      <p id="smallText">
+        New here?
+        <a href="signup_page.html">Create an account</a>
+      </p>
     </div>
+  </div>
 
-    <div class="container">
-        <div class="row">
-            <span id="username">username: </span>
-            <input type="text" id="input1">
-        </div>
-        <div class="row">
-            <span id="password">password: </span>
-            <input type="password" id="input2">
-        </div>
-    </div>
-
-    <div class="btn">
-        <button id="signin" onclick="signIn()">sign in</button>
-    </div>
-
-    <p id="error"></p>
-
-    <script src="auth.js"></script>
-
+  <script src="auth.js"></script>
 </body>
 </html>

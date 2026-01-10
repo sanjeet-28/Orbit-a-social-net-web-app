@@ -1,43 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sign up</title>
-    <link rel="stylesheet" href="signup_page.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit | Sign Up</title>
+  <link rel="stylesheet" href="signup_page.css" />
 </head>
 <body>
-    <nav id="nav">orbit.com</nav>
+  <nav id="nav">
+    <span id="brand">orbit.com</span>
+    <a id="topBtn" href="signin_page.html">Already a user: Sign In</a>
+  </nav>
 
-    <div class="already">
-        <span id="olduser">already a user: </span>
-        <a href="signin_page.html">
-            <button id="signin">sign in</button>
-        </a>
+  <div id="container">
+    <h2 id="title">Sign Up</h2>
+    <p id="subtitle">Join Orbit 🚀</p>
+
+    <div class="card">
+      <label class="label" for="input1">Username</label>
+      <input id="input1" type="text" placeholder="Choose a username" autocomplete="username" />
+
+      <label class="label" for="input2">Password</label>
+      <input id="input2" type="password" placeholder="Create a password" autocomplete="new-password" />
+
+      <label class="label" for="input3">Confirm Password</label>
+      <input id="input3" type="password" placeholder="Re-enter password" autocomplete="new-password" />
+
+      <button id="btn" onclick="signUp()">Create Account</button>
+
+      <p id="smallText">
+        Already have an account?
+        <a href="signin_page.html">Sign in</a>
+      </p>
     </div>
+  </div>
 
-    <div class="container">
-        <div class="row">
-            <span id="username">username: </span>
-            <input type="text" id="input1">
-        </div>
-        <div class="row">
-            <span id="password">password: </span>
-            <input type="password" id="input2">
-        </div>
-        <div class="row">
-            <span id="confirmpassword"> confirm password: </span>
-            <input type="password" id="input3">
-        </div>
-    </div>
-
-    <div class="btn">
-        <button id="signup" onclick="signUp()">sign up</button>
-    </div>
-
-    <p id="error"></p>
-
-    <script src="auth.js"></script>
-
+  <script src="auth.js"></script>
 </body>
 </html>
